@@ -1,0 +1,1 @@
+Weighted Least Squares (WLS) Linear Regression is used when certain observations have higher variances than the others. 
